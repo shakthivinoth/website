@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT Library Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- JS -->
+    <script src="script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar fade-left">
+        <h2 class="logo-title">📚 Library</h2>
+
+        <ul class="menu">
+            <li class="active">🏠 Dashboard</li>
+            <li>📁 Category</li>
+            <li>📖 My Library</li>
+            <li>⬇️ Download</li>
+            <li>⭐ Favorite</li>
+            <li>⚙️ Setting</li>
+            <li>❓ Help</li>
+        </ul>
+
+        <button class="logout">Log Out</button>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-box fade-in">
+
+        <!-- SEARCH BAR -->
+        <header class="search-bar slide-down">
+            <input type="text" placeholder="Search book name, author, edition...">
+            <div class="profile">
+                <img src="profile.jpg" alt="Profile">
+                <span id="profileName">Department of CSBS</span>
+            </div>
+        </header>
+
+        <!-- WELCOME -->
+        <section class="welcome-box zoom-in">
+            <div>
+                <h2>Welcome Back! 👋</h2>
+                <p>Explore the best collection of books and journals</p>
+                <button class="btn-latest btn-ripple">Show latest</button>
+            </div>
+            <img src="welcome.png" class="welcome-img" alt="Welcome">
+        </section>
+
+        <!-- ================= RECOMMENDED BOOKS ================= -->
+        <section class="book-section">
+            <h3>🔥 Recommended For You</h3>
+
+            <div class="book-grid">
+
+                <!-- BOOK CARD 1 -->
+                <div class="book-card pop recommended"
+                     data-title="Programming in C"
+                     data-author="Ritchie & Kernighan"
+                     data-pages="500 Pages"
+                     data-year="2005"
+                     data-desc="Learn fundamentals of the C programming language with clear examples."
+                     data-img="book1.jpg">
+
+                    <span class="badge">Recommended</span>
+
+                    <img src="book1.jpg" alt="Book">
+                    <h4>Programming in C</h4>
+                    <p>Ritchie – 2005</p>
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+
+                    <div class="book-actions">
+                        <button class="fav-btn">⭐</button>
+                        <button class="read-btn">📖 Read</button>
+                    </div>
+                </div>
+
+                <!-- BOOK CARD 2 -->
+                <div class="book-card pop"
+                     data-title="DSA Made Easy"
+                     data-author="Narasimha"
+                     data-pages="420 Pages"
+                     data-year="2013"
+                     data-desc="A simplified approach to Data Structures and Algorithms."
+                     data-img="book2.jpg">
+
+                    <img src="book2.jpg" alt="Book">
+                    <h4>DSA Made Easy</h4>
+                    <p>Narasimha – 2013</p>
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+
+                    <div class="book-actions">
+                        <button class="fav-btn">⭐</button>
+                        <button class="read-btn">📖 Read</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= POPULAR BOOKS ================= -->
+        <section class="book-section">
+            <h3>📌 Popular Now</h3>
+
+            <div class="book-grid">
+
+                <!-- BOOK CARD 3 -->
+                <div class="book-card pop"
+                     data-title="Python Crash Course"
+                     data-author="Eric Matthes"
+                     data-pages="560 Pages"
+                     data-year="2019"
+                     data-desc="Hands-on introduction to Python programming."
+                     data-img="book3.jpg">
+
+                    <img src="book3.jpg" alt="Book">
+                    <h4>Python Crash Course</h4>
+                    <p>Eric Matthes</p>
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+
+                    <div class="book-actions">
+                        <button class="fav-btn">⭐</button>
+                        <button class="read-btn">📖 Read</button>
+                    </div>
+                </div>
+
+                <!-- BOOK CARD 4 -->
+                <div class="book-card pop"
+                     data-title="Clean Code"
+                     data-author="Robert C. Martin"
+                     data-pages="464 Pages"
+                     data-year="2008"
+                     data-desc="A handbook of agile software craftsmanship."
+                     data-img="book4.jpg">
+
+                    <img src="book4.jpg" alt="Book">
+                    <h4>Clean Code</h4>
+                    <p>Robert Martin</p>
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+
+                    <div class="book-actions">
+                        <button class="fav-btn">⭐</button>
+                        <button class="read-btn">📖 Read</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= BOOK PREVIEW PANEL ================= -->
+    <aside class="preview fade-right">
+
+        <img src="book1.jpg" class="cover" alt="Book Cover">
+
+        <h2>Programming in C</h2>
+        <p>Ritchie & Kernighan</p>
+
+        <div class="details">
+            <span>500 Pages</span>
+            <span>2005</span>
+            <span>⭐⭐⭐⭐⭐</span>
+        </div>
+
+        <p class="desc">
+            Learn fundamentals of the C programming language with clear examples.
+        </p>
+
+        <button class="btn-read btn-ripple">Read</button>
+    </aside>
+
+</body>
+</html>
